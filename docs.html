@@ -1,0 +1,334 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Documentation — Claude Mini</title>
+<meta name="description" content="Claude Mini documentation: download and install on Windows, shortcuts, settings, compact mode, tray, security and privacy, troubleshooting, and building from source.">
+<meta name="keywords" content="Claude Mini documentation, Claude Mini manual, Claude Mini shortcuts, Claude Mini Windows install, claude.ai desktop wrapper">
+<meta name="author" content="Debbroto Kumar Karmokar">
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+<meta name="theme-color" content="#D97757">
+<link rel="canonical" href="https://debbrotokumark.github.io/Claude-Mini/docs.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Claude Mini">
+<meta property="og:url" content="https://debbrotokumark.github.io/Claude-Mini/docs.html">
+<meta property="og:locale" content="en_US">
+<meta property="og:locale:alternate" content="bn_BD">
+<meta property="og:title" content="Documentation — Claude Mini">
+<meta property="og:description" content="Complete user manual for Claude Mini on Windows: download, install, global shortcuts, settings, compact mode, system tray, privacy, troubleshooting, and building from source.">
+<meta property="og:image" content="https://debbrotokumark.github.io/Claude-Mini/assets/screenshot-desktop.png">
+<meta property="og:image:alt" content="Claude Mini floating window on a Windows 11 desktop">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Documentation — Claude Mini">
+<meta name="twitter:description" content="Complete user manual for Claude Mini on Windows: install, shortcuts, settings, compact mode, tray, privacy and troubleshooting.">
+<meta name="twitter:image" content="https://debbrotokumark.github.io/Claude-Mini/assets/screenshot-desktop.png">
+<link rel="icon" type="image/png" href="assets/icon.png">
+<link rel="apple-touch-icon" href="assets/icon.png">
+<link rel="manifest" href="site.webmanifest">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "TechArticle",
+      "headline": "Claude Mini — User Manual & Documentation",
+      "description": "Claude Mini documentation: download and install on Windows, shortcuts, settings, compact mode, tray, security and privacy, troubleshooting, and building from source.",
+      "url": "https://debbrotokumark.github.io/Claude-Mini/docs.html",
+      "image": "https://debbrotokumark.github.io/Claude-Mini/assets/screenshot-desktop.png",
+      "author": {
+        "@type": "Person",
+        "name": "Debbroto Kumar Karmokar"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://debbrotokumark.github.io/Claude-Mini/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Documentation",
+          "item": "https://debbrotokumark.github.io/Claude-Mini/docs.html"
+        }
+      ]
+    }
+  ]
+}
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;600;700;800&family=Inter:wght@400;500;600;700&family=Hind+Siliguri:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--cream:#FAF7F2;--cream2:#F6E8DE;--ink:#211A14;--ink2:#5C5148;--coral:#D97757;--coral-dark:#C25E3F;--peach:#E8A87C;--white:#fff;--border:#EADFD3;--shadow:0 18px 45px rgba(33,26,20,.10);--radius:20px}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:84px}
+body{font-family:'Inter',system-ui,sans-serif;background:var(--cream);color:var(--ink);line-height:1.65;font-size:16px}
+h1,h2,h3{font-family:'Plus Jakarta Sans',sans-serif;line-height:1.2;letter-spacing:-.02em}
+html[lang="bn"] body{font-family:'Hind Siliguri','Inter',system-ui,sans-serif}
+html[lang="bn"] h1,html[lang="bn"] h2,html[lang="bn"] h3,html[lang="bn"] h4{font-family:'Hind Siliguri','Plus Jakarta Sans',sans-serif;letter-spacing:0}
+a{color:var(--coral-dark);text-decoration:none}
+img{max-width:100%;display:block}
+.container{max-width:1160px;margin:0 auto;padding:0 22px}
+.nav{position:sticky;top:0;z-index:100;background:rgba(250,247,242,.86);backdrop-filter:blur(14px);border-bottom:1px solid var(--border)}
+.nav-inner{max-width:1160px;margin:0 auto;padding:13px 22px;display:flex;align-items:center;gap:28px}
+.brand{display:flex;align-items:center;gap:11px;font-family:'Plus Jakarta Sans',sans-serif;font-weight:800;font-size:1.22rem;color:var(--ink)}
+.brand img{width:36px;height:36px;object-fit:contain;filter:drop-shadow(0 3px 8px rgba(217,119,87,.28))}
+.brand small{font-size:.68rem;font-weight:700;color:var(--coral-dark);background:var(--cream2);border-radius:999px;padding:2px 8px}
+.nav-links{display:flex;gap:24px;list-style:none;margin-left:auto;align-items:center}
+.nav-links a:not(.btn){color:var(--ink2);font-weight:600;font-size:.96rem}
+.btn{display:inline-flex;align-items:center;gap:9px;background:var(--coral);color:#fff;font-family:'Plus Jakarta Sans',sans-serif;font-weight:700;font-size:1rem;padding:13px 24px;border-radius:14px;transition:transform .2s,background .2s;box-shadow:0 10px 24px rgba(217,119,87,.32)}
+.btn:hover{background:var(--coral-dark);transform:translateY(-2px)}
+.btn-sm{padding:9px 18px;font-size:.93rem;border-radius:11px}
+.lang-switch{display:inline-flex;align-items:center;background:#fff;border:1px solid var(--border);border-radius:11px;padding:3px;gap:2px}
+.lang-switch button{border:0;background:transparent;color:var(--ink2);font-family:inherit;font-weight:700;font-size:.82rem;padding:5px 10px;border-radius:8px;cursor:pointer;transition:background .2s,color .2s;line-height:1.2}
+.lang-switch button:hover{color:var(--ink)}
+.lang-switch button.active{background:var(--coral);color:#fff}
+.nav-toggle{display:none;background:none;border:1px solid var(--border);border-radius:10px;padding:8px 11px;cursor:pointer;margin-left:auto}
+.layout{display:grid;grid-template-columns:260px 1fr;gap:44px;max-width:1160px;margin:0 auto;padding:44px 22px 80px}
+.sidebar{position:sticky;top:96px;align-self:start;background:#fff;border:1px solid var(--border);border-radius:var(--radius);padding:20px}
+.sidebar h3{font-size:.82rem;letter-spacing:.08em;text-transform:uppercase;color:var(--ink2);margin-bottom:12px}
+.sidebar a:not(.btn){display:block;padding:8px 12px;border-radius:10px;color:var(--ink2);font-weight:600;font-size:.95rem}
+.sidebar a:not(.btn):hover,.sidebar a:not(.btn).active{background:var(--cream2);color:var(--ink)}
+.sidebar .dl{margin-top:16px;display:flex;width:100%}
+.doc h1{font-size:clamp(2rem,4vw,2.7rem);font-weight:800;margin-bottom:12px}
+.doc .lead{color:var(--ink2);font-size:1.1rem;margin-bottom:28px;max-width:640px}
+.doc section{padding:34px 0;border-top:1px solid var(--border)}
+.doc section:first-of-type{border-top:0}
+.doc h2{font-size:1.55rem;margin-bottom:12px}
+.doc h3{font-size:1.15rem;margin:20px 0 8px}
+.doc p{color:var(--ink2);margin-bottom:12px}
+.doc p b,.doc li b{color:var(--ink)}
+.doc ul,.doc ol{margin:0 0 14px 22px;color:var(--ink2)}
+.doc li{margin-bottom:7px}
+.doc code{background:#fff;border:1px solid var(--border);border-radius:7px;padding:2px 8px;font-size:.88rem}
+.doc pre{background:#211A14;color:#FDF6EF;border-radius:14px;padding:18px 20px;overflow-x:auto;margin:12px 0;font-size:.9rem;line-height:1.6}
+.doc pre code{background:none;border:0;padding:0;color:inherit}
+kbd{background:#fff;border:1px solid var(--border);border-bottom-width:2px;border-radius:8px;padding:3px 9px;font-weight:700;font-size:.86rem;white-space:nowrap}
+table{width:100%;border-collapse:collapse;background:#fff;border:1px solid var(--border);border-radius:14px;overflow:hidden;margin:14px 0}
+th,td{padding:13px 16px;text-align:left;border-bottom:1px solid var(--border);font-size:.96rem}
+th{background:#211A14;color:#fff;font-family:'Plus Jakarta Sans',sans-serif;font-size:.86rem;letter-spacing:.04em;text-transform:uppercase}
+tr:last-child td{border-bottom:0}
+.callout{background:#FFF3EC;border:1px solid #F0C9B4;border-radius:14px;padding:16px 20px;margin:16px 0}
+.callout p{margin:0;color:var(--ink)}
+.callout.info{background:#F6EFE7;border-color:var(--border)}
+.shot{border:1px solid var(--border);border-radius:16px;overflow:hidden;margin:16px 0;box-shadow:0 10px 26px rgba(33,26,20,.08)}
+.shot img{width:100%;height:auto}
+.shot figcaption{padding:12px 16px;background:#fff;font-size:.92rem;color:var(--ink2)}
+footer{background:#211A14;color:#CFC3B6;padding:52px 0 30px}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:36px;max-width:1160px;margin:0 auto;padding:0 22px}
+.foot-grid h4{color:#fff;margin-bottom:14px}
+.foot-grid a{color:#CFC3B6;display:block;padding:4px 0;font-size:.95rem}
+.foot-bottom{border-top:1px solid rgba(255,255,255,.12);margin:38px auto 0;max-width:1160px;padding:22px;display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;font-size:.88rem}
+@media(max-width:900px){
+ .layout{grid-template-columns:1fr}
+ .sidebar{position:static}
+ .nav-links{display:none;position:absolute;top:100%;left:0;right:0;background:#fff;flex-direction:column;align-items:flex-start;padding:18px 22px;border-bottom:1px solid var(--border);gap:14px}
+ .nav-links.open{display:flex}
+ .nav-toggle{display:block}
+ .foot-grid{grid-template-columns:1fr 1fr}
+}
+@media(max-width:560px){.foot-grid{grid-template-columns:1fr}}
+</style>
+</head>
+<body data-page="docs">
+<header class="nav">
+  <div class="nav-inner">
+    <a class="brand" href="index.html"><img src="assets/icon.png" alt="Claude Mini logo" width="36" height="36">Claude Mini<small>v1.0.0</small></a>
+    <button class="nav-toggle" id="navToggle" aria-label="Open menu"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#211A14" stroke-width="2.4" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="index.html#features" data-i18n="nav.features">Features</a></li>
+      <li><a href="index.html#screenshots" data-i18n="nav.screenshots">Screenshots</a></li>
+      <li><a href="index.html#faq" data-i18n="nav.faq">FAQ</a></li>
+      <li><a href="index.html" data-i18n="nav.home">Home</a></li>
+      <li><div class="lang-switch" role="group" aria-label="Language"><button type="button" data-set-lang="en" class="active">EN</button><button type="button" data-set-lang="bn">বাংলা</button></div></li>
+      <li><a class="btn btn-sm" href="https://drive.google.com/drive/folders/1uAfL9MfZquc8XaQe8KqxWneo4FxhfcLq?usp=sharing" target="_blank" rel="noopener" data-i18n="nav.download">Download</a></li>
+    </ul>
+  </div>
+</header>
+
+<div class="layout">
+  <aside class="sidebar">
+    <h3 data-i18n="doc.side.t">Documentation</h3>
+    <a href="#intro" data-i18n="doc.side.1">1. Introduction</a>
+    <a href="#install" data-i18n="doc.side.2">2. Download &amp; Install</a>
+    <a href="#shortcuts" data-i18n="doc.side.3">3. Shortcuts</a>
+    <a href="#settings" data-i18n="doc.side.4">4. Settings</a>
+    <a href="#compact" data-i18n="doc.side.5">5. Compact Mode</a>
+    <a href="#tray" data-i18n="doc.side.6">6. System Tray</a>
+    <a href="#security" data-i18n="doc.side.7">7. Security &amp; Privacy</a>
+    <a href="#troubleshooting" data-i18n="doc.side.8">8. Troubleshooting</a>
+    <a href="#build" data-i18n="doc.side.9">9. Build from Source</a>
+    <a href="#faq" data-i18n="doc.side.10">10. FAQ</a>
+    <a class="btn btn-sm dl" style="justify-content:center" href="https://drive.google.com/drive/folders/1uAfL9MfZquc8XaQe8KqxWneo4FxhfcLq?usp=sharing" target="_blank" rel="noopener" data-i18n="btn.download_win">Download for Windows</a>
+  </aside>
+
+  <main class="doc">
+    <h1 id="intro" data-i18n="doc.h1">Claude Mini — User Manual</h1>
+    <p class="lead" data-i18n="doc.lead">Claude Mini v1.0.0 is a lightweight, floating, always-on-top desktop companion for the <b>real Claude website</b>. It is built with Electron 33.4.11, is MIT licensed, and runs on Windows 10/11 (x64). This manual covers everything: install, shortcuts, settings, compact mode, the tray, security, troubleshooting and building from source.</p>
+    <div class="callout info"><p data-i18n="doc.intro.call"><b>What this is — and is not.</b> This is a compact window that shows the actual Claude website at <b>claude.ai/new</b>. It is not a chatbot, not an Anthropic API client, and not a separate login system. You sign in on claude.ai exactly as you would in a browser, and your session persists between restarts.</p></div>
+
+    <section id="install">
+      <h2 data-i18n="doc.s2.h2">2. Download &amp; Install</h2>
+      <p data-i18n="doc.s2.req"><b>Requirements:</b> Windows 10 or Windows 11 (x64), internet access, and a Claude account — Free, Pro or Max.</p>
+      <ol>
+        <li data-i18n="doc.s2.li1">Download <code>Claude Mini-1.0.0-portable-x64.exe</code> (~71 MB) from the <a href="https://drive.google.com/drive/folders/1uAfL9MfZquc8XaQe8KqxWneo4FxhfcLq?usp=sharing" target="_blank" rel="noopener">Google Drive download folder</a>.</li>
+        <li data-i18n="doc.s2.li2">Double-click the file to run it. No installation is needed — it is a portable build.</li>
+        <li data-i18n="doc.s2.li3">If Windows SmartScreen warns you, click <b>More info</b> &rarr; <b>Run anyway</b>. The build is unsigned, so this warning is expected on first run.</li>
+        <li data-i18n="doc.s2.li4">Sign in on claude.ai inside the app window the first time — email, Google or Apple. That is it: the session is kept in the app&rsquo;s own persistent browser profile, so next time the window opens already signed in.</li>
+      </ol>
+      <div class="callout"><p data-i18n="doc.s2.call"><b>NSIS installer:</b> an installer build is not included in this release. It needs Windows (or Wine on Linux) to build. On a real Windows machine, run <code>npm install</code> then <code>npm run dist:win</code> — see <a href="#build">Build from Source</a>.</p></div>
+      <figure class="shot"><img src="assets/screenshot-desktop.png" alt="Claude Mini floating as a small window on a Windows 11 desktop" width="1373" height="818" loading="lazy" decoding="async"><figcaption data-i18n="doc.s2.cap">The portable app running as a small floating window on Windows 11.</figcaption></figure>
+    </section>
+
+    <section id="shortcuts">
+      <h2 data-i18n="doc.s3.h2">3. Shortcuts</h2>
+      <p data-i18n="doc.s3.p1">Three shortcuts cover almost everything. All of them are configurable in Settings, and conflicts are reported instead of silently ignored.</p>
+      <table>
+        <thead><tr><th data-i18n="key.th1">Action</th><th data-i18n="doc.s3.th2">Default shortcut</th></tr></thead>
+        <tbody>
+          <tr><td data-i18n="key.r1.a"><b>Show / hide Claude Mini</b></td><td><kbd>Ctrl</kbd> + <kbd>Shift</kbd> + <kbd>Space</kbd></td></tr>
+          <tr><td data-i18n="key.r2.a"><b>Copy selected text</b></td><td><kbd>Ctrl</kbd> + <kbd>Shift</kbd> + <kbd>C</kbd></td></tr>
+          <tr><td data-i18n="key.r3.a"><b>Minimise / hide the window</b></td><td data-i18n="doc.s3.r3.s"><kbd>Esc</kbd> (in the app chrome)</td></tr>
+        </tbody>
+      </table>
+      <h3 data-i18n="doc.s3.h3">Titlebar controls</h3>
+      <ul>
+        <li data-i18n="doc.s3.li1"><b>Pin</b> — toggle always on top.</li>
+        <li data-i18n="doc.s3.li2"><b>Sidebar button</b> — toggle compact mode.</li>
+        <li data-i18n="doc.s3.li3"><b>Chevron</b> — collapse the window to a 64 px prompt bar, click again to expand.</li>
+        <li data-i18n="doc.s3.li4"><b>Gear</b> — open Settings.</li>
+        <li data-i18n="doc.s3.li5"><b>Minimise / Close</b> — minimise hides the window; close hides it to the tray (configurable). To quit completely, use Tray &rarr; Exit.</li>
+      </ul>
+      <p data-i18n="doc.s3.p2">Claude&rsquo;s own copy buttons inside the website keep working as normal, alongside <kbd>Ctrl</kbd> + <kbd>Shift</kbd> + <kbd>C</kbd>.</p>
+    </section>
+
+    <section id="settings">
+      <h2 data-i18n="doc.s4.h2">4. Settings</h2>
+      <p data-i18n="doc.s4.p1">Open Settings from the gear button in the titlebar or from the tray menu. Your login stays in the app&rsquo;s own browser session — no passwords are stored in Settings.</p>
+      <table>
+        <thead><tr><th data-i18n="doc.s4.th1">Setting</th><th data-i18n="doc.s4.th2">Default</th><th data-i18n="doc.s4.th3">What it does</th></tr></thead>
+        <tbody>
+          <tr><td>Always on top</td><td data-i18n="doc.s4.r1.d">On</td><td data-i18n="doc.s4.r1.w">Keeps the window above other windows.</td></tr>
+          <tr><td>Close button hides to tray</td><td data-i18n="doc.s4.r2.d">On</td><td data-i18n="doc.s4.r2.w">Closing hides the app to the tray instead of quitting.</td></tr>
+          <tr><td>Compact mode</td><td data-i18n="doc.s4.r3.d">On</td><td data-i18n="doc.s4.r3.w">Hides Claude&rsquo;s sidebar for a prompt-first view (best-effort).</td></tr>
+          <tr><td>Only input box</td><td data-i18n="doc.s4.r4.d">Off</td><td data-i18n="doc.s4.r4.w">Shows the prompt box only.</td></tr>
+          <tr><td>Window opacity</td><td data-i18n="doc.s4.r5.d">100%</td><td data-i18n="doc.s4.r5.w">Adjustable from 70% to 100%.</td></tr>
+          <tr><td>Default width / height</td><td data-i18n="doc.s4.r6.d">420 &times; 650 px</td><td data-i18n="doc.s4.r6.w">Size used when the window is reset; resizable 360 &times; 520 to 900 &times; 1000.</td></tr>
+          <tr><td>Launch on Windows startup</td><td data-i18n="doc.s4.r7.d">Off</td><td data-i18n="doc.s4.r7.w">Starts the app when Windows starts.</td></tr>
+          <tr><td>Start minimised</td><td data-i18n="doc.s4.r8.d">On</td><td data-i18n="doc.s4.r8.w">Starts hidden in the tray.</td></tr>
+          <tr><td>Theme</td><td>System</td><td data-i18n="doc.s4.r9.v">System, light or dark.</td></tr>
+          <tr><td>Shortcuts</td><td data-i18n="doc.s4.r10.d">See above</td><td data-i18n="doc.s4.r10.w">Edit the show/hide and copy shortcuts; conflicts are reported.</td></tr>
+        </tbody>
+      </table>
+      <h3 data-i18n="doc.s4.h3">Reset and clear data</h3>
+      <ul>
+        <li data-i18n="doc.s4.li1"><b>Restore defaults</b> — returns all settings to their defaults.</li>
+        <li data-i18n="doc.s4.li2"><b>Clear session / cache</b> — wipes cookies, local storage, caches, IndexedDB and service workers for the app&rsquo;s session, with a warning first. Use it to sign out completely or to fix a broken login.</li>
+      </ul>
+      <figure class="shot"><img src="assets/screenshot-settings.png" alt="Claude Mini Settings window" width="542" height="646" loading="lazy" decoding="async"><figcaption data-i18n="doc.s4.cap">Settings: window, startup and appearance options in one place.</figcaption></figure>
+    </section>
+
+    <section id="compact">
+      <h2 data-i18n="doc.s5.h2">5. Compact Mode</h2>
+      <p data-i18n="doc.s5.p1">Compact mode hides Claude&rsquo;s sidebar and history chrome so the chat and prompt box fill the small window. Toggle it from the titlebar sidebar button, the tray menu, or Settings.</p>
+      <div class="callout"><p data-i18n="doc.s5.call"><b>Best-effort, by design.</b> Compact mode works by hiding parts of Claude&rsquo;s page, so it depends on Claude&rsquo;s current page markup. If Anthropic changes the site, the sidebar may stop hiding. In that case the app falls back to the full website — nothing breaks, and you can keep using Full website mode from the titlebar or tray until an update restores compact mode.</p></div>
+      <p data-i18n="doc.s5.p2"><b>Only input box</b> mode (in Settings) goes one step further and shows the prompt box only — useful when the window is collapsed to its smallest useful size.</p>
+    </section>
+
+    <section id="tray">
+      <h2 data-i18n="doc.s6.h2">6. System Tray</h2>
+      <p data-i18n="doc.s6.p1">The tray icon is the app&rsquo;s home when the window is hidden. Right-click it (or click it) for:</p>
+      <ul>
+        <li data-i18n="doc.s6.li1"><b>Show / Hide</b> — the same as <kbd>Ctrl</kbd> + <kbd>Shift</kbd> + <kbd>Space</kbd>.</li>
+        <li data-i18n="doc.s6.li2"><b>Always on Top</b> — toggle pinning.</li>
+        <li data-i18n="doc.s6.li3"><b>Compact Mode</b> — toggle the sidebar hiding.</li>
+        <li data-i18n="doc.s6.li4"><b>Open Full Claude Website</b> — opens claude.ai in your system browser.</li>
+        <li data-i18n="doc.s6.li5"><b>Settings</b> — open the Settings window.</li>
+        <li data-i18n="doc.s6.li6"><b>Exit</b> — really quits the app. Closing the window alone does not quit while &ldquo;Close button hides to tray&rdquo; is on.</li>
+      </ul>
+    </section>
+
+    <section id="security">
+      <h2 data-i18n="doc.s7.h2">7. Security &amp; Privacy</h2>
+      <ul>
+        <li data-i18n="doc.s7.li1"><b>No API, no passwords, no tokens.</b> Auth is Chromium&rsquo;s own cookie and session storage in the persistent partition (<code>persist:claude-mini</code>) under the app&rsquo;s userData folder.</li>
+        <li data-i18n="doc.s7.li2"><b>Sandboxed website.</b> Context isolation on, Node integration off, sandbox on, web security on. The website cannot reach Node, the filesystem or the shell. Only a minimal, validated preload bridge exists for the app chrome.</li>
+        <li data-i18n="doc.s7.li3"><b>Navigation allowlist.</b> Only claude.ai / anthropic.com hosts and the Google / Apple sign-in hosts Claude offers may navigate inside the app. Everything else opens in your default browser.</li>
+        <li data-i18n="doc.s7.li4"><b>Voice privacy.</b> The microphone is granted only to the claude.ai origin; the camera is never granted. No audio is recorded or uploaded by this app — voice uses Claude&rsquo;s own controls.</li>
+        <li data-i18n="doc.s7.li5"><b>Error handling.</b> Offline or load failures show a friendly overlay with a Retry button instead of a blank window.</li>
+      </ul>
+      <div class="callout info"><p data-i18n="doc.s7.call"><b>Disclaimer:</b> Claude is a product of Anthropic. Claude Mini is an independent window wrapper and is not affiliated with or endorsed by Anthropic.</p></div>
+    </section>
+
+    <section id="troubleshooting">
+      <h2 data-i18n="doc.s8.h2">8. Troubleshooting</h2>
+      <table>
+        <thead><tr><th data-i18n="doc.s8.th1">Problem</th><th data-i18n="doc.s8.th2">What to do</th></tr></thead>
+        <tbody>
+          <tr><td data-i18n="doc.s8.r1.p">SmartScreen warns on first run</td><td data-i18n="doc.s8.r1.s">Expected — the portable build is unsigned. Click <b>More info</b> &rarr; <b>Run anyway</b>.</td></tr>
+          <tr><td data-i18n="doc.s8.r2.p">Claude shows an error / blank page</td><td data-i18n="doc.s8.r2.s">Check your internet connection, then press <b>Retry</b> on the error overlay. If claude.ai itself is down, wait and retry.</td></tr>
+          <tr><td data-i18n="doc.s8.r3.p">Sidebar no longer hides in compact mode</td><td data-i18n="doc.s8.r3.s">Claude&rsquo;s page markup has likely changed. Use Full website mode for now — compact mode is best-effort and falls back gracefully.</td></tr>
+          <tr><td data-i18n="doc.s8.r4.p">Shortcut does nothing</td><td data-i18n="doc.s8.r4.s">Another app may have claimed the same shortcut. Open Settings, check the shortcut editor — conflicts are reported there — and pick a different combination.</td></tr>
+          <tr><td data-i18n="doc.s8.r5.p">Login expired or stuck</td><td data-i18n="doc.s8.r5.s">Settings &rarr; <b>Clear session</b> (with warning), then sign in again on claude.ai.</td></tr>
+          <tr><td data-i18n="doc.s8.r6.p">Window opens off-screen</td><td data-i18n="doc.s8.r6.s">Saved bounds are validated against your current displays on launch; if a monitor was removed, the window is moved back on-screen automatically.</td></tr>
+          <tr><td data-i18n="doc.s8.r7.p">App will not start</td><td data-i18n="doc.s8.r7.s">Make sure you are on Windows 10/11 (x64) and that the exe was not blocked by antivirus quarantine. Re-download from the <a href="https://drive.google.com/drive/folders/1uAfL9MfZquc8XaQe8KqxWneo4FxhfcLq?usp=sharing" target="_blank" rel="noopener">Drive folder</a> if the file is incomplete (~71 MB expected).</td></tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section id="build">
+      <h2 data-i18n="doc.s9.h2">9. Build from Source</h2>
+      <p data-i18n="doc.s9.p1">You need Node.js 20+ and npm. The source is MIT licensed.</p>
+      <pre><code># On Windows (PowerShell), in the project folder:
+npm install
+npm start            # run in development
+npm run dist:win     # NSIS installer + portable .exe (needs Windows, or Wine on Linux)
+npm run dist:win:portable   # portable .exe only
+npm run pack         # unpacked directory build (no installer)
+npm run check        # syntax-check all source files
+npm run smoke        # headless smoke test (use xvfb-run on Linux)</code></pre>
+      <p data-i18n="doc.s9.p2"><b>Linux cross-build note:</b> <code>npm run dist:win</code> from Linux packs the Windows app correctly, but the NSIS installer step needs Wine. With signing off (the default), the portable exe builds fine on Linux. To build the NSIS installer, run <code>npm run dist:win</code> on a real Windows machine, or install Wine 8+ on Linux and re-run.</p>
+      <p data-i18n="doc.s9.p3"><b>Smoke test:</b> 16 of 17 automated checks pass on the reference build. The single failing check was the live claude.ai load on a Linux host behind a TLS-intercepting proxy (certificate error from the test environment), not a fault in the app — the error overlay with Retry is shown correctly in that case.</p>
+    </section>
+
+    <section id="faq">
+      <h2 data-i18n="doc.s10.h2">10. FAQ</h2>
+      <h3 data-i18n="doc.s10.q1">Is Claude Mini official?</h3>
+      <p data-i18n="doc.s10.a1">No — it is an independent wrapper, not affiliated with or endorsed by Anthropic.</p>
+      <h3 data-i18n="doc.s10.q2">Do I need an API key?</h3>
+      <p data-i18n="doc.s10.a2">No. There is no API. Sign in on claude.ai in the app with your Free, Pro or Max account.</p>
+      <h3 data-i18n="doc.s10.q3">Does it work on Mac or Linux?</h3>
+      <p data-i18n="doc.s10.a3">The released build is Windows 10/11 (x64) only. The Electron source can be built for other platforms, but that is not provided or tested in this release.</p>
+      <h3 data-i18n="doc.s10.q4">How do I contact the developer?</h3>
+      <p data-i18n="doc.s10.a4">Debbroto Kumar Karmokar — <a href="mailto:info.debkk@gmail.com">info.debkk@gmail.com</a> or <a href="tel:+8801745532992">+880 1745-532992</a> (<a href="https://wa.me/8801745532992" target="_blank" rel="noopener">WhatsApp</a>).</p>
+      <p style="margin-top:24px"><a class="btn" href="https://drive.google.com/drive/folders/1uAfL9MfZquc8XaQe8KqxWneo4FxhfcLq?usp=sharing" target="_blank" rel="noopener" data-i18n="doc.s10.btn">Download Claude Mini for Windows</a></p>
+    </section>
+  </main>
+</div>
+
+<footer>
+  <div class="foot-grid">
+    <div><h4 style="color:#fff">Claude Mini</h4><p data-i18n="foot.desc">A lightweight, floating, always-on-top window for the real Claude website. Free, MIT licensed, made for Windows.</p></div>
+    <div><h4 data-i18n="foot.prod">Product</h4><a href="index.html#features" data-i18n="nav.features">Features</a><a href="index.html#screenshots" data-i18n="nav.screenshots">Screenshots</a><a href="index.html#shortcuts" data-i18n="nav.shortcuts">Shortcuts</a><a href="index.html" data-i18n="nav.home">Home</a><a href="https://drive.google.com/drive/folders/1uAfL9MfZquc8XaQe8KqxWneo4FxhfcLq?usp=sharing" target="_blank" rel="noopener" data-i18n="nav.download">Download</a></div>
+    <div><h4 data-i18n="foot.con">Contact</h4><a href="mailto:info.debkk@gmail.com">info.debkk@gmail.com</a><a href="tel:+8801745532992">+880 1745-532992</a><a href="https://wa.me/8801745532992" target="_blank" rel="noopener">WhatsApp</a><a href="https://claude.ai/new" target="_blank" rel="noopener">claude.ai/new</a></div>
+  </div>
+  <div class="foot-bottom">
+    <span data-i18n="foot.copy">&copy; 2026 Debbroto Kumar Karmokar &middot; Claude Mini v1.0.0 &middot; MIT Licence</span>
+    <span data-i18n="foot.disc">Claude is a product of Anthropic. Claude Mini is an independent window wrapper, not affiliated with or endorsed by Anthropic.</span>
+  </div>
+</footer>
+<script src="assets/lang.js"></script>
+<script>
+document.getElementById('navToggle').addEventListener('click',function(){document.getElementById('navLinks').classList.toggle('open');});
+var links=document.querySelectorAll('.sidebar a[href^="#"]');
+function mark(){var pos=window.scrollY+140;var cur=null;links.forEach(function(a){var el=document.querySelector(a.getAttribute('href'));if(el&&el.offsetTop<=pos)cur=a;});links.forEach(function(a){a.classList.toggle('active',a===cur);});}
+window.addEventListener('scroll',mark);mark();
+</script>
+</body>
+</html>

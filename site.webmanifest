@@ -1,0 +1,17 @@
+{
+  "name": "Claude Mini — Floating Claude for Windows",
+  "short_name": "Claude Mini",
+  "description": "A lightweight, floating, always-on-top window for the real Claude website (claude.ai/new) on Windows 10/11.",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#FAF7F2",
+  "theme_color": "#D97757",
+  "icons": [
+    {
+      "src": "assets/icon.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}
